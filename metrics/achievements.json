@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-28T06:54:43.325438+00:00",
+ "generated_at": "2026-12-28T22:40:20.062068+00:00",
  "submissions": 1,
  "finished": 1,
  "counts": {
-  "personality": 0,
   "local-proof": 1,
-  "connected": 0,
-  "first-skill": 0,
+  "personality": 0,
+  "started": 1,
   "complete": 1,
-  "started": 1
+  "first-skill": 0,
+  "connected": 0
  }
 }
